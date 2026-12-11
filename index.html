@@ -1,0 +1,185 @@
+l<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study: A Quiet Corner on the Internet | MJ Davis</title>
+  <meta name="description" content="How I art-directed my personal website: a soft, glassy, ocean-inspired home for poetry, lifestyle writing and digital art.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="effects.css">
+  <style>
+    /* Para sa case study page lang (hindi nagagalaw ang ibang pages) */
+    .cs-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px; margin-top: 28px; }
+    .cs-meta b { display: block; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--sea-deep); margin-bottom: 2px; }
+    .cs-meta span { font-size: 0.9rem; }
+    .cs-lead { font-family: 'Instrument Serif', serif; font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.4; color: var(--sea); max-width: 720px; }
+    .cs-block { margin-top: 0; }
+    .cs-block p { max-width: 680px; margin-bottom: 14px; font-size: 0.95rem; }
+    .cs-words { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .cs-words span { padding: 8px 16px; border-radius: 999px; background: rgba(255, 255, 255, 0.4); border: 1px solid var(--glass-line); font-family: 'Instrument Serif', serif; font-size: 1.15rem; color: var(--sea); }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 14px; margin: 18px 0 28px; }
+    .swatch i { display: block; height: 64px; border-radius: 16px; border: 1px solid var(--glass-line); box-shadow: var(--glass-shadow); }
+    .swatch b { display: block; margin-top: 8px; font-size: 0.78rem; font-weight: 500; }
+    .swatch span { font-size: 0.74rem; opacity: 0.8; }
+    .type-specimen { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin: 18px 0 8px; }
+    .type-specimen > div { padding: 20px; border-radius: 18px; background: rgba(255, 255, 255, 0.28); border: 1px solid var(--glass-line); }
+    .type-specimen small { display: block; margin-top: 8px; font-size: 0.74rem; opacity: 0.8; }
+    .t-serif { font-family: 'Instrument Serif', serif; font-size: 2.4rem; line-height: 1.1; color: var(--sea); }
+    .t-script { font-family: 'Mrs Saint Delafield', cursive; font-size: 3.2rem; line-height: 1.1; color: var(--sea); }
+    .t-sans { font-size: 1.05rem; }
+    .media-slot { margin: 22px 0 6px; min-height: 220px; display: grid; place-items: center; text-align: center; padding: 24px; border-radius: 22px; border: 1.5px dashed rgba(47, 111, 148, 0.45); background: rgba(255, 255, 255, 0.22); font-size: 0.85rem; color: var(--sea-deep); }
+    .media-slot img, .media-slot video { width: 100%; height: auto; border-radius: 18px; display: block; }
+    .fix-list { list-style: none; display: grid; gap: 14px; }
+    .fix-list li { padding: 18px 20px; border-radius: 18px; background: rgba(255, 255, 255, 0.28); border: 1px solid var(--glass-line); font-size: 0.92rem; }
+    .fix-list b { display: block; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 1.25rem; color: var(--sea); margin-bottom: 4px; }
+    .cs-note { margin-top: 18px; padding: 18px 22px; border-radius: 18px; background: rgba(184, 180, 240, 0.28); border: 1px solid var(--glass-line); font-size: 0.9rem; max-width: 680px; }
+  </style>
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="effects.js" defer></script>
+</head>
+<body>
+
+  <div class="bg-ocean-waves" aria-hidden="true">
+    <div class="bg-wave-band bg-wave-1"></div>
+    <div class="bg-wave-band bg-wave-2"></div>
+    <div class="bg-wave-band bg-wave-3"></div>
+  </div>
+
+  <header class="navbar">
+    <a href="https://mjhane1223.github.io/janeworldfullofarts/" class="logo" aria-label="MJ Davis, home"><span class="logo-mj">MJ</span><span class="logo-name">Davis</span></a>
+    <nav>
+      <a href="https://mjhane1223.github.io/janeworldfullofarts/AboutMe.html">About</a>
+      <a href="https://mjhane1223.github.io/janeworldfullofarts/Lifestyle.html">Lifestyle</a>
+      <a href="https://mjhane1223.github.io/janeworldfullofarts/Poetry.html">Poetry</a>
+      <a href="https://mjhane1223.github.io/janeworldfullofarts/Artwork.html">Artworks</a>
+      <a href="https://mjhane1223.github.io/janeworldfullofarts/Shop.html">Shop</a>
+      <a href="https://mjhane1223.github.io/janeworldfullofarts/Testimonials.html">Kind Words</a>
+      <a href="https://mjhane1223.github.io/janeworldfullofarts/Connect.html">Connect</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="back-row"><a href="https://mjhane1223.github.io/janeworldfullofarts/" class="link-btn">← Visit the live site</a></div>
+
+    <div class="glass-box" style="margin-top: 24px;">
+      <p class="eyebrow">Case study</p>
+      <div class="section-header" style="margin-bottom: 18px;">
+        <h1>A quiet corner on the internet</h1>
+      </div>
+      <p class="cs-lead">A soft, glassy, ocean-inspired home for my poetry, lifestyle journal and digital art, with a small shop for my prints.</p>
+
+      <div class="cs-meta">
+        <div><b>Role</b><span>Art direction, UI design, content</span></div>
+        <div><b>Build</b><span>AI-assisted coding, directed by me page by page</span></div>
+        <div><b>Type</b><span>Personal website &amp; portfolio</span></div>
+        <div><b>Status</b><span>Live</span></div>
+      </div>
+      <p style="margin-top: 24px;"><a class="btn" href="https://mjhane1223.github.io/janeworldfullofarts/">Visit the live site</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header"><h2>The goal</h2><span>Why I made it</span></div>
+    <div class="cs-block">
+      <p>I write poems, make digital illustrations and keep a diary of slow days, but all of it lived in different apps. I wanted one calm place where it all felt like it belonged together, and where people could read, look, and buy a print without feeling rushed.</p>
+      <p>The website is also my diary, so it needed to be easy for me to update without touching code every time.</p>
+      <div class="media-slot" role="img" aria-label="Placeholder for a screen recording of the site">
+        <!-- Palitan ang buong <div> na ito ng:  <video src="demo.mp4" controls muted loop playsinline></video>  o  <img src="home.png" alt="Home page of my website"> -->
+        <span>Place a 20–30 second screen recording of the site here<br>(scroll, hover the titles, open a poem).</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header"><h2>The vibe</h2><span>Design direction</span></div>
+    <div class="cs-block">
+      <p>I didn't start from a template. I started from a feeling: standing by the sea in the late afternoon, quiet, a little nostalgic, a little dreamy. Everything I asked for came back to these words:</p>
+      <div class="cs-words"><span>Quiet</span><span>Soft</span><span>Ocean</span><span>Glass</span><span>Handwritten</span><span>Slow</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header"><h2>The design system</h2><span>Colors, type, glass</span></div>
+    <div class="cs-block">
+      <p>Warm sand for the page, sea blues for ink and water, and lavender, blush and peach as small sweet accents.</p>
+      <div class="swatches">
+        <div class="swatch"><i style="background:#F6EBD3"></i><b>Sand</b><span>#F6EBD3</span></div>
+        <div class="swatch"><i style="background:#2F6F94"></i><b>Sea</b><span>#2F6F94</span></div>
+        <div class="swatch"><i style="background:#285F80"></i><b>Deep sea</b><span>#285F80</span></div>
+        <div class="swatch"><i style="background:#1F4A66"></i><b>Ink</b><span>#1F4A66</span></div>
+        <div class="swatch"><i style="background:#9CCBF0"></i><b>Sky</b><span>#9CCBF0</span></div>
+        <div class="swatch"><i style="background:#B8B4F0"></i><b>Lavender</b><span>#B8B4F0</span></div>
+        <div class="swatch"><i style="background:#F3C6DD"></i><b>Blush</b><span>#F3C6DD</span></div>
+        <div class="swatch"><i style="background:#FFE3C8"></i><b>Peach</b><span>#FFE3C8</span></div>
+      </div>
+
+      <div class="type-specimen">
+        <div><div class="t-serif">Instrument Serif</div><small>Titles and poems: elegant, a little editorial.</small></div>
+        <div><div class="t-script">Davis</div><small>Mrs Saint Delafield: my signature, used only in the logo.</small></div>
+        <div><div class="t-sans">Poppins Light</div><small>Body and navigation: clean, easy on the eyes.</small></div>
+      </div>
+
+      <p style="margin-top: 22px;"><b>Glass is the rule.</b> Every box (cards, forms, the navbar, the poem pages) uses the same translucent glass, so the moving waves stay visible behind the content on every page. It's the one idea that ties the whole site together.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header"><h2>Key decisions</h2><span>What shaped the site</span></div>
+    <div class="grid">
+      <article class="card"><h3>Waves behind everything</h3><p>Slow, layered waves sit behind the glass on every page, so even an empty page still feels like the sea.</p></article>
+      <article class="card"><h3>Words that move</h3><p>Titles ripple letter by letter on hover, and descriptions and poems answer your cursor. Reading a poem feels a little magical.</p></article>
+      <article class="card"><h3>Three per row</h3><p>Poems, artworks and journal entries share one calm 3-column rhythm, so no page feels bigger or louder than another.</p></article>
+    </div>
+    <div class="media-slot" role="img" aria-label="Placeholder for artwork and poetry page screenshots">
+      <!-- Palitan ng mga screenshot, hal.: <img src="artworks.png" alt="Artworks page"> -->
+      <span>Place screenshots here: Poetry, Artworks and About on desktop and phone.</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header"><h2>Problems I solved</h2><span>Direction in action</span></div>
+    <ul class="fix-list">
+      <li><b>Every page looked slightly different</b>I noticed the navbar, boxes and footer didn't match from page to page. We moved everything into one shared stylesheet, so a single change now updates the whole site.</li>
+      <li><b>The footer jumped when scrolling up</b>A script was resizing it. I asked for a stable footer, and it now stays at the bottom using CSS only, with my social links on every page.</li>
+      <li><b>The waves disappeared on phones</b>The footer was covering them on short pages. A wave layer now sits just above the footer and behind the cards, on any screen size.</li>
+      <li><b>A mystery box in the message form</b>It turned out to be a hidden anti-spam field with no styling. We hid it, then made every field, including the dropdown, clear glass like the rest.</li>
+      <li><b>Updating should be easy</b>Journal entries, artworks and kind words live in simple list files. I add text and pictures there, and the pages update themselves.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-header"><h2>How I worked with AI</h2><span>My process</span></div>
+    <div class="cs-block">
+      <p>I built this site by directing an AI coding assistant, often called "vibe coding". I didn't write the code by hand; I described the feeling I wanted, reviewed every page on my own phone and laptop, and kept sending precise feedback until it matched what I saw in my head.</p>
+      <p>The code is the tool. The palette, the mood, the consistency rules, the interactions and the content are my decisions.</p>
+      <div class="cs-note">I'm still learning to code. My strength here is art direction, taste and knowing when something is off, even by a few pixels.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header"><h2>What's next</h2><span>Looking ahead</span></div>
+    <div class="cs-block">
+      <p>More journal stories with photos, new prints in the shop, and my first Kind Words from visitors. I'd also like to add a short sound of the sea, as a quiet little extra.</p>
+      <p><a class="btn" href="https://mjhane1223.github.io/janeworldfullofarts/">Visit the live site</a></p>
+    </div>
+  </section>
+
+  <div class="wave-shore" aria-hidden="true"><div class="shore-band shore-1"></div><div class="shore-band shore-2"></div></div>
+
+  <footer class="footer" id="site-footer">
+    <a href="https://mjhane1223.github.io/janeworldfullofarts/" class="logo" aria-label="MJ Davis, home"><span class="logo-mj">MJ</span><span class="logo-name">Davis</span></a>
+    <p class="footer-note">Thank you for visiting my quiet corner on the internet.</p>
+    <div class="socials">
+      <a href="https://www.instagram.com/janed_art23/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://ko-fi.com/janed_art23" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+      <a href="https://www.threads.com/@janed_art23" target="_blank" rel="noopener noreferrer">Threads</a>
+      <a href="https://4621322690747.gumroad.com/" target="_blank" rel="noopener noreferrer">Gumroad</a>
+    </div>
+    <p class="copyright">© 2026 MJ Davis. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
